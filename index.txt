@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison ERA — Bien-être féminin & Parenthèses mensuelles à Brest</title>
+    <meta name="description" content="Équilibre • Reconnexion • Ancrage. Des événements mensuels dédiés au bien-être féminin à Brest : Pilates, nutrition, massages, relaxation et ateliers créatifs.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        era: {
+                            cream: '#FDFBF7',
+                            sand: '#F5EFE6',
+                            burgundy: '#4d1c27',
+                            burgundyLight: '#6b2938',
+                            sun: '#ffe35a',
+                            sky: '#61abbf',
+                            olive: '#666619',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FDFBF7;
+            color: #4d1c27;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px -15px rgba(77, 28, 39, 0.08);
+        }
+        .badge-tilt {
+            transform: rotate(-2deg);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-era-sun selection:text-era-burgundy">
+
+    <!-- NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-era-cream/95 backdrop-blur-md border-b border-era-burgundy/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex flex-col leading-none group">
+                <span class="text-[10px] uppercase tracking-[0.35em] text-era-olive font-semibold">Maison</span>
+                <span class="font-serif text-3xl font-bold tracking-tight text-era-burgundy group-hover:opacity-80 transition">ERA</span>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#concept" class="hover:text-era-sky transition">L'Esprit ERA</a>
+                <a href="#evenements" class="hover:text-era-sky transition">Événements</a>
+                <a href="#collectif" class="hover:text-era-sky transition">Le Collectif</a>
+                <a href="#magazine" class="hover:text-era-sky transition">Le Magazine</a>
+                <a href="#contact" class="hover:text-era-sky transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://my.weezevent.com/evenement-era-decembre-2026" target="_blank" rel="noopener noreferrer" 
+                   class="bg-era-burgundy text-era-cream hover:bg-era-burgundyLight text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full transition shadow-sm flex items-center gap-2">
+                    <span>Réserver ERA #04</span>
+                    <span class="inline-block w-2 h-2 rounded-full bg-era-sun animate-pulse"></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-28">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Texte Hero -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-era-sand border border-era-burgundy/15 text-xs font-semibold tracking-widest uppercase text-era-olive">
+                        <span>Équilibre</span>
+                        <span>•</span>
+                        <span>Reconnexion</span>
+                        <span>•</span>
+                        <span>Ancrage</span>
+                    </div>
+
+                    <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.05] text-era-burgundy">
+                        Des parenthèses mensuelles dédiées au <span class="italic font-normal text-era-olive">bien-être féminin</span> à Brest.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-era-burgundy/80 max-w-xl leading-relaxed">
+                        Chaque mois, dans un lieu inspirant à Brest, nous réunissons Pilates, nutrition, auto-massage, relaxation et créativité pour vous offrir un moment hors du temps, sans pression ni perfection.
+                    </p>
+
+                    <div class="pt-2 flex flex-wrap items-center gap-4">
+                        <a href="https://my.weezevent.com/evenement-era-decembre-2026" target="_blank" rel="noopener noreferrer"
+                           class="bg-era-sun text-era-burgundy font-bold px-7 py-4 rounded-full hover:brightness-95 transition shadow-md text-sm sm:text-base">
+                            Réserver ma place • 05 Décembre
+                        </a>
+                        <a href="#evenements" class="px-6 py-4 rounded-full border border-era-burgundy/25 font-semibold text-sm hover:bg-era-sand transition">
+                            Découvrir le programme
+                        </a>
+                    </div>
+
+                    <div class="pt-4 flex items-center gap-6 text-xs text-era-burgundy/70 font-medium">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-era-sky"></span>
+                            <span>En solo ou en duo</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-era-olive"></span>
+                            <span>Places limitées</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-era-burgundy"></span>
+                            <span>Brest & alentours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visuel Hero -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-[2rem] overflow-hidden aspect-[4/5] editorial-shadow border-4 border-white bg-era-sand">
+                        <img src="images/hero-ambiance.jpg" 
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%221000%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2248%25%22 font-family=%22sans-serif%22 font-size=%2222%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/hero-ambiance.jpg</text><text x=%2250%25%22 y=%2253%25%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%23666619%22 text-anchor=%22middle%22>Placer votre photo principale ici</text></svg>';"
+                             alt="Ambiance Maison ERA Brest" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-era-burgundy/65 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-era-cream">
+                            <p class="text-xs uppercase tracking-widest text-era-sun font-semibold mb-1">Prochain rendez-vous</p>
+                            <p class="font-serif text-2xl font-semibold">Samedi 05 Décembre 2026</p>
+                            <p class="text-sm opacity-90">La Bulle • Les Capucins, Brest (14h30 – 17h30)</p>
+                        </div>
+                    </div>
+                    <!-- Badge flottant -->
+                    <div class="hidden sm:block absolute -top-5 -left-6 bg-era-burgundy text-era-cream p-4 rounded-2xl shadow-xl badge-tilt max-w-[190px]">
+                        <p class="font-serif italic text-lg leading-tight text-era-sun">« Prendre soin de soi, simplement. »</p>
+                        <p class="text-[11px] mt-1 opacity-80">5 expertes brestoises réunies pour vous.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONCEPT & PILIERS -->
+    <section id="concept" class="py-20 bg-era-sand/70 border-y border-era-burgundy/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center mb-14">
+                <span class="text-xs uppercase tracking-[0.25em] text-era-olive font-bold">Notre Philosophie</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold mt-2 text-era-burgundy">Cinq univers pour ralentir et se retrouver</h2>
+                <p class="mt-4 text-era-burgundy/80 text-sm sm:text-base">
+                    Chez Maison ERA, nous croyons en un bien-être décomplexé, ancré dans le quotidien et adapté au rythme de chaque femme.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                <div class="bg-era-cream p-6 rounded-2xl border border-era-burgundy/10 editorial-shadow">
+                    <div class="w-10 h-10 rounded-full bg-era-sun/40 flex items-center justify-center font-serif font-bold text-lg mb-4">01</div>
+                    <h3 class="font-serif text-2xl font-semibold mb-2">Pilates & Cycle</h3>
+                    <p class="text-xs leading-relaxed text-era-burgundy/80">Bouger en accord avec sa physiologie féminine, renforcer ses appuis et libérer les tensions.</p>
+                </div>
+                <div class="bg-era-cream p-6 rounded-2xl border border-era-burgundy/10 editorial-shadow">
+                    <div class="w-10 h-10 rounded-full bg-era-sky/30 flex items-center justify-center font-serif font-bold text-lg mb-4">02</div>
+                    <h3 class="font-serif text-2xl font-semibold mb-2">Nutrition</h3>
+                    <p class="text-xs leading-relaxed text-era-burgundy/80">Une approche gourmande, sans culpabilité, centrée sur l'écoute des sensations et l'énergie.</p>
+                </div>
+                <div class="bg-era-cream p-6 rounded-2xl border border-era-burgundy/10 editorial-shadow">
+                    <div class="w-10 h-10 rounded-full bg-era-olive/20 flex items-center justify-center font-serif font-bold text-lg mb-4">03</div>
+                    <h3 class="font-serif text-2xl font-semibold mb-2">Auto-massage</h3>
+                    <p class="text-xs leading-relaxed text-era-burgundy/80">Des gestes simples (ventre, crâne, nuque) pour apaiser le système nerveux et relâcher le corps.</p>
+                </div>
+                <div class="bg-era-cream p-6 rounded-2xl border border-era-burgundy/10 editorial-shadow">
+                    <div class="w-10 h-10 rounded-full bg-era-burgundy/15 flex items-center justify-center font-serif font-bold text-lg mb-4">04</div>
+                    <h3 class="font-serif text-2xl font-semibold mb-2">Douceur & Soin</h3>
+                    <p class="text-xs leading-relaxed text-era-burgundy/80">Apprendre à écouter ses signaux de fatigue et s'accorder du repos avant l'épuisement.</p>
+                </div>
+                <div class="bg-era-cream p-6 rounded-2xl border border-era-burgundy/10 editorial-shadow sm:col-span-2 lg:col-span-1">
+                    <div class="w-10 h-10 rounded-full bg-era-sun/40 flex items-center justify-center font-serif font-bold text-lg mb-4">05</div>
+                    <h3 class="font-serif text-2xl font-semibold mb-2">Créativité</h3>
+                    <p class="text-xs leading-relaxed text-era-burgundy/80">Poser son téléphone, créer de ses mains (linogravure...) et savourer l'instant sans jugement.</p>
+                </div>
+            </div>
+
+            <!-- Galerie d'ambiance des ateliers -->
+            <div class="mt-14">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
+                    <div>
+                        <p class="text-xs uppercase tracking-[0.2em] text-era-olive font-bold">En images</p>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-era-burgundy">L'esprit des rencontres Maison ERA</h3>
+                    </div>
+                    <p class="text-xs text-era-burgundy/70">Dossier local : <code class="bg-era-cream px-2 py-0.5 rounded border border-era-burgundy/15">images/</code></p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="rounded-2xl overflow-hidden aspect-[3/4] relative group editorial-shadow bg-era-cream">
+                        <img src="images/atelier-relaxation.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22800%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23FDFBF7%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%234d1c27%22 text-anchor=%22middle%22>images/atelier-relaxation.jpg</text></svg>';"
+                             alt="Relaxation sous plaid" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-era-burgundy/75 via-transparent to-transparent flex items-end p-4">
+                            <span class="text-xs font-medium text-era-cream">Relaxation & Ancrage</span>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden aspect-[3/4] relative group editorial-shadow bg-era-cream">
+                        <img src="images/atelier-pilates.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22800%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23FDFBF7%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%234d1c27%22 text-anchor=%22middle%22>images/atelier-pilates.jpg</text></svg>';"
+                             alt="Séance Pilates" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-era-burgundy/75 via-transparent to-transparent flex items-end p-4">
+                            <span class="text-xs font-medium text-era-cream">Mouvement & Pilates</span>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden aspect-[3/4] relative group editorial-shadow bg-era-cream">
+                        <img src="images/atelier-nutrition.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22800%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23FDFBF7%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%234d1c27%22 text-anchor=%22middle%22>images/atelier-nutrition.jpg</text></svg>';"
+                             alt="Pause gourmande et nutrition" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-era-burgundy/75 via-transparent to-transparent flex items-end p-4">
+                            <span class="text-xs font-medium text-era-cream">Nutrition & Partage</span>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden aspect-[3/4] relative group editorial-shadow bg-era-cream">
+                        <img src="images/atelier-massage.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22800%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23FDFBF7%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%234d1c27%22 text-anchor=%22middle%22>images/atelier-massage.jpg</text></svg>';"
+                             alt="Atelier auto-massage" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-era-burgundy/75 via-transparent to-transparent flex items-end p-4">
+                            <span class="text-xs font-medium text-era-cream">Auto-massage & Détente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÉVÉNEMENTS À VENIR & ARCHIVES -->
+    <section id="evenements" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- PROCHAIN ÉVÉNEMENT -->
+            <div class="mb-20">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-era-sun text-era-burgundy text-xs font-bold uppercase tracking-wider mb-2">
+                            Inscriptions ouvertes • ERA #04
+                        </span>
+                        <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Le prochain rendez-vous</h2>
+                    </div>
+                    <p class="text-sm text-era-burgundy/75">Réservation sécurisée via notre billetterie Weezevent</p>
+                </div>
+
+                <div class="bg-era-burgundy text-era-cream rounded-[2rem] overflow-hidden editorial-shadow grid lg:grid-cols-12">
+                    <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-between space-y-8">
+                        <div>
+                            <div class="flex flex-wrap gap-3 text-xs font-semibold uppercase tracking-wider text-era-sun mb-4">
+                                <span>📅 Samedi 05 Décembre 2026</span>
+                                <span>•</span>
+                                <span>🕑 14h30 – 17h30</span>
+                            </div>
+                            <h3 class="font-serif text-3xl sm:text-4xl font-semibold mb-4">
+                                Parenthèse d'Hiver aux Capucins
+                            </h3>
+                            <p class="text-era-cream/85 text-sm sm:text-base leading-relaxed mb-6">
+                                Un après-midi imaginé pour prendre soin de soi, se détendre, découvrir, créer du lien… et surtout passer un bon moment ensemble avant les fêtes.
+                            </p>
+
+                            <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                                <div class="bg-white/10 rounded-xl p-4">
+                                    <p class="text-era-sun font-serif text-xl font-semibold">Atelier Créatif</p>
+                                    <p class="text-xs text-era-cream/80 mt-1">Initiation à la linogravure avec Zoé</p>
+                                </div>
+                                <div class="bg-white/10 rounded-xl p-4">
+                                    <p class="text-era-sky font-serif text-xl font-semibold">Auto-massage</p>
+                                    <p class="text-xs text-era-cream/80 mt-1">Détente du ventre & respiration</p>
+                                </div>
+                                <div class="bg-white/10 rounded-xl p-4">
+                                    <p class="text-era-sun font-serif text-xl font-semibold">Nutrition</p>
+                                    <p class="text-xs text-era-cream/80 mt-1">Digestion, douceur & surprises gourmandes</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-era-cream/70">Lieu du rendez-vous</p>
+                                <p class="font-semibold text-sm">La Bulle (Climb Up) — 25 Rue de Pontaniou, Les Capucins, 29200 Brest</p>
+                            </div>
+                            <a href="https://my.weezevent.com/evenement-era-decembre-2026" target="_blank" rel="noopener noreferrer"
+                               class="bg-era-sun text-era-burgundy font-bold px-7 py-3.5 rounded-full hover:brightness-95 transition text-center text-sm shrink-0">
+                                Je réserve (Solo ou Duo) →
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 relative min-h-[280px] bg-era-burgundyLight">
+                        <img src="images/event-decembre-capucins.jpg" 
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22900%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%236b2938%22/><text x=%2250%25%22 y=%2248%25%22 font-family=%22sans-serif%22 font-size=%2220%22 fill=%22%23ffe35a%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/event-decembre-capucins.jpg</text><text x=%2250%25%22 y=%2253%25%22 font-family=%22sans-serif%22 font-size=%2215%22 fill=%22%23FDFBF7%22 text-anchor=%22middle%22>Visuel ERA %2304 (05 Décembre)</text></svg>';"
+                             alt="La Bulle Les Capucins Brest" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- ÉVÉNEMENTS PASSÉS (ARCHIVES DYNAMIQUES) -->
+            <div>
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.25em] text-era-olive font-bold">Rétrospective</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-1">Nos éditions passées à Brest</h2>
+                    </div>
+                    <button onclick="toggleAdminModal()" 
+                            class="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2.5 rounded-full border border-era-burgundy/25 hover:bg-era-burgundy hover:text-era-cream transition self-start sm:self-auto">
+                        <span>+ Ajouter un événement passé</span>
+                    </button>
+                </div>
+
+                <!-- Grille des événements passés -->
+                <div id="past-events-grid" class="grid md:grid-cols-3 gap-8">
+                    <!-- Rempli automatiquement par JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LE COLLECTIF (L'ÉQUIPE) -->
+    <section id="collectif" class="py-20 bg-era-sand/70 border-y border-era-burgundy/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center mb-14">
+                <span class="text-xs uppercase tracking-[0.25em] text-era-olive font-bold">Les Fondatrices</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold mt-2">Cinq femmes, cinq expertises</h2>
+                <p class="mt-4 text-sm sm:text-base text-era-burgundy/80">
+                    En participant à un événement Maison ERA, vous bénéficiez également de <strong class="text-era-burgundy">-10 % sur nos prestations individuelles</strong> à Brest et à distance.
+                </p>
+            </div>
+
+            <!-- Ordre exact : Gaëlle, Marie, Léa, Anaïs, Zoé -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- 1. Gaëlle -->
+                <div class="bg-era-cream rounded-2xl overflow-hidden border border-era-burgundy/10 editorial-shadow flex flex-col">
+                    <div class="aspect-[4/5] bg-era-sand relative overflow-hidden">
+                        <img src="images/gaelle.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2220%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/gaelle.jpg</text></svg>';"
+                             alt="Gaëlle — Pilates & Physiologie féminine" class="w-full h-full object-cover object-top">
+                        <span class="absolute top-3 left-3 bg-era-cream/90 backdrop-blur-sm text-era-burgundy text-[10px] font-bold px-2.5 py-1 rounded-full">01 • Gaëlle</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-era-olive">Pilates & Cycle</span>
+                            <h3 class="font-serif text-2xl font-semibold mt-0.5">Gaëlle</h3>
+                            <p class="text-xs text-era-burgundy/75 mt-2 leading-relaxed">
+                                Spécialiste en physiologie féminine et sportive. Cours de Pilates adaptés à votre énergie et vos phases de cycle.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-t border-era-burgundy/10 text-xs space-y-1">
+                            <p class="font-semibold text-era-burgundy">-10 % sur ton tapis</p>
+                            <a href="https://instagram.com/cyclegaelle" target="_blank" class="text-era-sky hover:underline block">@cyclegaelle</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Marie -->
+                <div class="bg-era-cream rounded-2xl overflow-hidden border border-era-burgundy/10 editorial-shadow flex flex-col">
+                    <div class="aspect-[4/5] bg-era-sand relative overflow-hidden">
+                        <img src="images/marie.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2220%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/marie.jpg</text></svg>';"
+                             alt="Marie — Diététicienne-nutritionniste" class="w-full h-full object-cover object-top">
+                        <span class="absolute top-3 left-3 bg-era-cream/90 backdrop-blur-sm text-era-burgundy text-[10px] font-bold px-2.5 py-1 rounded-full">02 • Marie</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-era-sky">Nutrition</span>
+                            <h3 class="font-serif text-2xl font-semibold mt-0.5">Marie</h3>
+                            <p class="text-xs text-era-burgundy/75 mt-2 leading-relaxed">
+                                Diététicienne-nutritionniste. Rééquilibrage alimentaire décomplexé, écoute des sensations et plaisir de manger.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-t border-era-burgundy/10 text-xs space-y-1">
+                            <p class="font-semibold text-era-burgundy">-10 % sur ton suivi</p>
+                            <a href="https://instagram.com/marielijour_diet" target="_blank" class="text-era-sky hover:underline block">@marielijour_diet</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Léa -->
+                <div class="bg-era-cream rounded-2xl overflow-hidden border border-era-burgundy/10 editorial-shadow flex flex-col">
+                    <div class="aspect-[4/5] bg-era-sand relative overflow-hidden">
+                        <img src="images/lea.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2220%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/lea.jpg</text></svg>';"
+                             alt="Léa — Massage & Auto-massage" class="w-full h-full object-cover object-top">
+                        <span class="absolute top-3 left-3 bg-era-cream/90 backdrop-blur-sm text-era-burgundy text-[10px] font-bold px-2.5 py-1 rounded-full">03 • Léa</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-era-olive">Massage</span>
+                            <h3 class="font-serif text-2xl font-semibold mt-0.5">Léa</h3>
+                            <p class="text-xs text-era-burgundy/75 mt-2 leading-relaxed">
+                                Masseuse à domicile à Brest et alentours. Rituels de détente profonde, respiration et auto-massage du ventre.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-t border-era-burgundy/10 text-xs space-y-1">
+                            <p class="font-semibold text-era-burgundy">-10 % sur ton massage</p>
+                            <a href="https://instagram.com/lkalm_bienetre" target="_blank" class="text-era-sky hover:underline block">@lkalm_bienetre</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Anaïs -->
+                <div class="bg-era-cream rounded-2xl overflow-hidden border border-era-burgundy/10 editorial-shadow flex flex-col">
+                    <div class="aspect-[4/5] bg-era-sand relative overflow-hidden">
+                        <img src="images/anais.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2220%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/anais.jpg</text></svg>';"
+                             alt="Anaïs — Soins & Bien-être" class="w-full h-full object-cover object-top">
+                        <span class="absolute top-3 left-3 bg-era-cream/90 backdrop-blur-sm text-era-burgundy text-[10px] font-bold px-2.5 py-1 rounded-full">04 • Anaïs</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-era-sky">Bien-être & Soin</span>
+                            <h3 class="font-serif text-2xl font-semibold mt-0.5">Anaïs</h3>
+                            <p class="text-xs text-era-burgundy/75 mt-2 leading-relaxed">
+                                Prothésiste ongulaire et masseuse à Châteaulin. Accompagnement au lâcher-prise et à l'écoute de soi.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-t border-era-burgundy/10 text-xs space-y-1">
+                            <p class="font-semibold text-era-burgundy">-10 % sur ton soin</p>
+                            <a href="https://instagram.com/lesalondenanou" target="_blank" class="text-era-sky hover:underline block">@lesalondenanou</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Zoé -->
+                <div class="bg-era-cream rounded-2xl overflow-hidden border border-era-burgundy/10 editorial-shadow flex flex-col">
+                    <div class="aspect-[4/5] bg-era-sand relative overflow-hidden">
+                        <img src="images/zoe.jpg"
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22750%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2220%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>images/zoe.jpg</text></svg>';"
+                             alt="Zoé — Ateliers créatifs" class="w-full h-full object-cover object-top">
+                        <span class="absolute top-3 left-3 bg-era-cream/90 backdrop-blur-sm text-era-burgundy text-[10px] font-bold px-2.5 py-1 rounded-full">05 • Zoé</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-era-olive">Création</span>
+                            <h3 class="font-serif text-2xl font-semibold mt-0.5">Zoé</h3>
+                            <p class="text-xs text-era-burgundy/75 mt-2 leading-relaxed">
+                                Community manager & animatrice d'ateliers créatifs. Créer de ses mains sans objectif de résultat, juste pour le plaisir.
+                            </p>
+                        </div>
+                        <div class="pt-4 mt-4 border-t border-era-burgundy/10 text-xs space-y-1">
+                            <p class="font-semibold text-era-burgundy">Ateliers & Communication</p>
+                            <a href="https://instagram.com/dailletcommunication" target="_blank" class="text-era-sky hover:underline block">@dailletcommunication</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LE MAGAZINE MAISON ERA -->
+    <section id="magazine" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-era-sand rounded-[2rem] p-8 sm:p-12 lg:p-16 border border-era-burgundy/10 editorial-shadow grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-block px-3 py-1 rounded-full bg-era-olive text-era-cream text-xs font-semibold uppercase tracking-wider">
+                        Guide Offert
+                    </span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold leading-tight">
+                        Le petit guide <span class="italic font-normal">Maison ERA</span> à emporter chez soi
+                    </h2>
+                    <p class="text-sm sm:text-base text-era-burgundy/80 leading-relaxed">
+                        Prolongez la parenthèse à la maison : retrouvez nos conseils sur le cycle féminin, la recette du Banana Bread moelleux de Marie, la routine détente de 5 minutes de Léa et nos bons plans bien-être à Brest.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <button onclick="openMagazinePreview()" 
+                                class="bg-era-burgundy text-era-cream font-semibold px-6 py-3.5 rounded-full hover:bg-era-burgundyLight transition text-sm">
+                            Feuilleter des extraits du Magazine
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Carte aperçu Magazine -->
+                <div class="lg:col-span-5">
+                    <div class="bg-era-cream p-6 rounded-2xl border border-era-burgundy/15 shadow-lg space-y-4">
+                        <div class="flex justify-between items-center border-b border-era-burgundy/10 pb-3">
+                            <span class="font-serif font-bold text-xl">MAISON ERA</span>
+                            <span class="text-xs text-era-olive font-semibold">Édition Automne-Hiver</span>
+                        </div>
+                        <ul class="space-y-2.5 text-xs sm:text-sm">
+                            <li class="flex justify-between"><span>04 • Pilates & Cycle avec Gaëlle</span><span class="text-era-olive font-semibold">Lire →</span></li>
+                            <li class="flex justify-between"><span>05 • Nutrition & Banana Bread de Marie</span><span class="text-era-olive font-semibold">Lire →</span></li>
+                            <li class="flex justify-between"><span>07 • Routine détente 5' avec Léa</span><span class="text-era-olive font-semibold">Lire →</span></li>
+                            <li class="flex justify-between"><span>08 • Ralentir avec Anaïs</span><span class="text-era-olive font-semibold">Lire →</span></li>
+                            <li class="flex justify-between"><span>09 • Créer sans pression avec Zoé</span><span class="text-era-olive font-semibold">Lire →</span></li>
+                        </ul>
+                        <div class="pt-3 border-t border-era-burgundy/10">
+                            <p class="text-[11px] text-era-burgundy/65">Inclus : vos coupons -10 % valables chez les 5 fondatrices.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & PARTENARIATS -->
+    <section id="contact" class="py-20 bg-era-burgundy text-era-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-6 space-y-6">
+                <span class="text-xs uppercase tracking-[0.25em] text-era-sun font-bold">Restons en lien</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Une question ou un lieu à Brest à nous proposer ?</h2>
+                <p class="text-era-cream/80 text-sm sm:text-base leading-relaxed">
+                    Chaque mois, Maison ERA investit un lieu chaleureux à Brest. Vous gérez un studio, un café, un espace culturel ou vous souhaitez participer à la prochaine édition ? Écrivez-nous.
+                </p>
+
+                <div class="space-y-3 pt-2 text-sm">
+                    <p class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">✉️</span>
+                        <a href="mailto:maison.era29@gmail.com" class="hover:text-era-sun transition underline">maison.era29@gmail.com</a>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">📸</span>
+                        <a href="https://instagram.com/era_maison" target="_blank" rel="noopener noreferrer" class="hover:text-era-sun transition">@era_maison sur Instagram</a>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">📍</span>
+                        <span>Brest, Finistère (29)</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6">
+                <form onsubmit="handleContactSubmit(event)" class="bg-era-cream text-era-burgundy p-8 rounded-3xl space-y-4 shadow-xl">
+                    <h3 class="font-serif text-2xl font-semibold">Nous envoyer un message</h3>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider mb-1">Votre prénom</label>
+                        <input type="text" required placeholder="Camille" class="w-full px-4 py-3 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm focus:outline-none focus:border-era-burgundy">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider mb-1">Votre email</label>
+                        <input type="email" required placeholder="camille@exemple.fr" class="w-full px-4 py-3 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm focus:outline-none focus:border-era-burgundy">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider mb-1">Sujet</label>
+                        <select class="w-full px-4 py-3 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm focus:outline-none focus:border-era-burgundy">
+                            <option>Question sur le prochain événement</option>
+                            <option>Proposer un lieu partenaire à Brest</option>
+                            <option>Demande presse / collaboration</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider mb-1">Message</label>
+                        <textarea rows="3" required placeholder="Votre message..." class="w-full px-4 py-3 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm focus:outline-none focus:border-era-burgundy"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-era-burgundy text-era-cream font-bold py-3.5 rounded-full hover:bg-era-burgundyLight transition text-sm">
+                        Envoyer à Maison ERA
+                    </button>
+                    <p id="contact-feedback" class="hidden text-xs text-era-olive font-semibold text-center pt-1">
+                        Merci ! Votre message est prêt à être envoyé vers maison.era29@gmail.com.
+                    </p>
+                </form>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center text-xs text-era-cream/60 gap-4">
+            <p>© 2026 Maison ERA — Brest. Tous droits réservés.</p>
+            <p>Équilibre • Reconnexion • Ancrage</p>
+        </div>
+    </section>
+
+    <!-- MODALE : AJOUTER UN ÉVÉNEMENT PASSÉ (ESPACE ÉQUIPE) -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-era-burgundy/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-era-cream rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-era-burgundy/15 max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-4">
+                <div>
+                    <span class="text-[11px] uppercase tracking-widest text-era-olive font-bold">Espace Équipe ERA</span>
+                    <h3 class="font-serif text-2xl font-semibold">Ajouter un événement passé</h3>
+                </div>
+                <button onclick="toggleAdminModal()" class="w-8 h-8 rounded-full bg-era-sand flex items-center justify-center font-bold">✕</button>
+            </div>
+            <p class="text-xs text-era-burgundy/75 mb-5">
+                Complétez cette fiche pour publier immédiatement une édition passée dans la rétrospective du site.
+            </p>
+            <form onsubmit="addPastEvent(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase mb-1">Titre de l'édition</label>
+                    <input id="ev-title" type="text" required placeholder="Ex: ERA #04 • Parenthèse d'Hiver" class="w-full px-4 py-2.5 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase mb-1">Date</label>
+                        <input id="ev-date" type="text" required placeholder="Ex: 05 Décembre 2026" class="w-full px-4 py-2.5 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase mb-1">Lieu à Brest</label>
+                        <input id="ev-location" type="text" required placeholder="Ex: Les Capucins" class="w-full px-4 py-2.5 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase mb-1">Photo souvenir (fichier ou chemin images/...)</label>
+                    <input id="ev-image-file" type="file" accept="image/*" class="w-full text-xs file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-era-burgundy file:text-era-cream hover:file:bg-era-burgundyLight mb-2">
+                    <input id="ev-image" type="text" placeholder="Ou chemin local : images/event-decembre.jpg" class="w-full px-4 py-2 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-xs">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase mb-1">Résumé des ateliers & ambiance</label>
+                    <textarea id="ev-desc" rows="3" required placeholder="Pilates, linogravure, auto-massage et goûter gourmand..." class="w-full px-4 py-2.5 rounded-xl bg-era-sand/60 border border-era-burgundy/15 text-sm"></textarea>
+                </div>
+                <div class="flex justify-end gap-3 pt-2">
+                    <button type="button" onclick="resetEvents()" class="text-xs text-era-burgundy/60 underline mr-auto">Réinitialiser</button>
+                    <button type="button" onclick="toggleAdminModal()" class="px-5 py-2.5 rounded-full border border-era-burgundy/20 text-xs font-semibold">Annuler</button>
+                    <button type="submit" class="px-6 py-2.5 rounded-full bg-era-burgundy text-era-cream text-xs font-bold">Publier l'archive</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODALE : APERÇU DU MAGAZINE -->
+    <div id="magazine-modal" class="fixed inset-0 z-50 hidden bg-era-burgundy/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-era-cream rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-era-burgundy/15 max-h-[90vh] overflow-y-auto space-y-6">
+            <div class="flex justify-between items-center border-b border-era-burgundy/10 pb-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-era-olive font-bold">Extrait du Guide</span>
+                    <h3 class="font-serif text-3xl font-semibold">Recette & Routine Bien-être</h3>
+                </div>
+                <button onclick="closeMagazinePreview()" class="w-8 h-8 rounded-full bg-era-sand flex items-center justify-center font-bold">✕</button>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6 text-sm">
+                <div class="bg-era-sand/70 p-5 rounded-2xl space-y-3">
+                    <span class="text-xs font-bold uppercase text-era-sky">Nutrition • Marie</span>
+                    <h4 class="font-serif text-2xl font-semibold">Banana Bread Moelleux</h4>
+                    <ul class="text-xs space-y-1 text-era-burgundy/85 list-disc pl-4">
+                        <li>4 bananes bien mûres (peau tachetée)</li>
+                        <li>1 œuf + 130 g de farine au choix</li>
+                        <li>70 g de beurre de cacahuètes</li>
+                        <li>40 g de noix + 50 g de chocolat noir</li>
+                        <li>1 c. à soupe de levure chimique</li>
+                    </ul>
+                    <p class="text-xs text-era-burgundy/75 pt-1">Cuisson : 35 min à 180 °C.</p>
+                </div>
+
+                <div class="bg-era-sand/70 p-5 rounded-2xl space-y-3">
+                    <span class="text-xs font-bold uppercase text-era-olive">Massage • Léa</span>
+                    <h4 class="font-serif text-2xl font-semibold">Routine Détente en 5'</h4>
+                    <ol class="text-xs space-y-1.5 text-era-burgundy/85 list-decimal pl-4">
+                        <li><strong>Respiration ventrale (1') :</strong> inspire 4s par le nez, expire 6s par la bouche.</li>
+                        <li><strong>Épaules & nuque (1') :</strong> monte les épaules 3s puis relâche d'un coup.</li>
+                        <li><strong>Auto-massage crâne & mâchoire (1')</strong></li>
+                        <li><strong>Massage du ventre (1') :</strong> cercles doux dans le sens des aiguilles d'une montre.</li>
+                        <li><strong>Scan corporel (1')</strong> des pieds jusqu'au visage.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Événements passés exacts : 21 Juin, 03 Octobre aux Capucins, 03 Novembre
+        const defaultPastEvents = [
+            {
+                title: "ERA #03 • Édition Automne",
+                date: "03 Novembre 2026",
+                location: "Brest",
+                image: "images/event-3novembre.jpg",
+                description: "Une parenthèse chaleureuse pour ralentir au cœur de l'automne : Pilates doux, auto-massage et partage gourmand."
+            },
+            {
+                title: "ERA #02 • Rendez-vous aux Capucins",
+                date: "03 Octobre 2026",
+                location: "Les Capucins, Brest",
+                image: "images/event-3octobre.jpg",
+                description: "Rencontre autour du mouvement, de la nutrition et du lâcher-prise dans l'ambiance lumineuse des Capucins à Brest."
+            },
+            {
+                title: "ERA #01 • Édition Solstice d'Été",
+                date: "21 Juin 2026",
+                location: "Brest",
+                image: "images/event-21juin.jpg",
+                description: "La toute première rencontre Maison ERA pour célébrer l'été : mouvement, reconnexion au corps et belles rencontres."
+            }
+        ];
+
+        function getEvents() {
+            const saved = localStorage.getItem('maison_era_past_events_v3');
+            return saved ? JSON.parse(saved) : defaultPastEvents;
+        }
+
+        function renderPastEvents() {
+            const grid = document.getElementById('past-events-grid');
+            const events = getEvents();
+            grid.innerHTML = events.map(ev => `
+                <article class="bg-era-cream rounded-2xl overflow-hidden border border-era-burgundy/10 editorial-shadow flex flex-col">
+                    <div class="aspect-[16/10] bg-era-sand relative overflow-hidden">
+                        <img src="${ev.image}" 
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22500%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23F5EFE6%22/><text x=%2250%25%22 y=%2248%25%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%234d1c27%22 text-anchor=%22middle%22 font-weight=%22bold%22>${encodeURIComponent(ev.image)}</text><text x=%2250%25%22 y=%2256%25%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%23666619%22 text-anchor=%22middle%22>Photo de l%27événement</text></svg>';"
+                             alt="${ev.title}" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 left-3 bg-era-cream/95 text-era-burgundy text-[11px] font-bold px-3 py-1 rounded-full shadow-sm">
+                            ${ev.date}
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-xs font-semibold text-era-olive uppercase tracking-wider mb-1">📍 ${ev.location}</p>
+                            <h3 class="font-serif text-2xl font-semibold mb-2">${ev.title}</h3>
+                            <p class="text-xs sm:text-sm text-era-burgundy/80 leading-relaxed">${ev.description}</p>
+                        </div>
+                        <div class="pt-4 mt-4 border-t border-era-burgundy/10 flex items-center justify-between text-xs text-era-burgundy/60">
+                            <span>Édition complète</span>
+                            <span>Maison ERA Brest</span>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function toggleAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.toggle('hidden');
+        }
+
+        function saveEventAndClose(newEvent) {
+            const events = getEvents();
+            events.unshift(newEvent);
+            localStorage.setItem('maison_era_past_events_v3', JSON.stringify(events));
+            renderPastEvents();
+            toggleAdminModal();
+        }
+
+        function addPastEvent(e) {
+            e.preventDefault();
+            const fileInput = document.getElementById('ev-image-file');
+            const textImage = document.getElementById('ev-image').value.trim();
+
+            const baseEvent = {
+                title: document.getElementById('ev-title').value,
+                date: document.getElementById('ev-date').value,
+                location: document.getElementById('ev-location').value,
+                description: document.getElementById('ev-desc').value,
+                image: textImage || 'images/atelier-relaxation.jpg'
+            };
+
+            if (fileInput.files && fileInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    baseEvent.image = evt.target.result;
+                    saveEventAndClose(baseEvent);
+                    e.target.reset();
+                };
+                reader.readAsDataURL(fileInput.files[0]);
+            } else {
+                saveEventAndClose(baseEvent);
+                e.target.reset();
+            }
+        }
+
+        function resetEvents() {
+            localStorage.removeItem('maison_era_past_events_v3');
+            renderPastEvents();
+            toggleAdminModal();
+        }
+
+        function openMagazinePreview() {
+            document.getElementById('magazine-modal').classList.remove('hidden');
+        }
+
+        function closeMagazinePreview() {
+            document.getElementById('magazine-modal').classList.add('hidden');
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            document.getElementById('contact-feedback').classList.remove('hidden');
+            e.target.reset();
+        }
+
+        // Initialisation au chargement
+        renderPastEvents();
+    </script>
+</body>
+</html>
